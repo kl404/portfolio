@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-playfair: var(--font-playfair);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Article content styles for Journal detail page */
+.article-content h1 {
+  @apply text-3xl font-playfair font-semibold text-gray-900 mt-12 mb-6;
+}
+.article-content h2 {
+  @apply text-2xl font-playfair font-semibold text-gray-900 mt-10 mb-4;
+}
+.article-content h3 {
+  @apply text-xl font-playfair font-semibold text-gray-900 mt-8 mb-3;
+}
+.article-content p {
+  @apply text-gray-700 leading-relaxed mb-6;
+}
+.article-content strong {
+  @apply font-semibold text-gray-900;
+}
+.article-content em {
+  @apply italic;
+}
+.article-content blockquote {
+  @apply border-l-4 border-gray-300 pl-6 ml-0 mb-6 text-gray-600 italic;
+}
+.article-content ul,
+.article-content ol {
+  @apply mb-6 pl-6;
+}
+.article-content li {
+  @apply mb-2 text-gray-700;
+}
+.article-content a {
+  @apply text-gray-900 underline hover:text-gray-700 transition-colors duration-200;
+}
